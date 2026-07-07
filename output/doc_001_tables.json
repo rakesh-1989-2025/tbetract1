@@ -1,0 +1,21 @@
+{
+  "document_id": "doc_001",
+  "tables": [
+    {
+      "table_id": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "title": "",
+      "columns": [
+        "Quarterly",
+        "Report"
+      ],
+      "rows": [
+        [
+          "2025-01-01",
+          "100"
+        ]
+      ]
+    }
+  ]
+}
